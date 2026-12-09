@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRESSURE SYSTEM · The Fare Evaders</title>
+<meta name="description" content="PRESSURE SYSTEM by The Fare Evaders. Twelve tracks about energy accumulating, transforming and releasing. Part of the Signal Archive.">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#090b0e;--bg2:#10141a;--bg3:#171d25;--line:#2a323d;--ink:#ece7dc;--dim:#98a0ab;--brass:#d9a441;--amber:#ff8a1f;--red:#e5483a;--ice:#8fd3e8;
+--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono","Courier New",monospace;
+--display:"Oswald","Bebas Neue","Barlow Condensed","Roboto Condensed","Arial Narrow","Helvetica Neue Condensed",Impact,sans-serif;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--mono);font-size:15px;line-height:1.6;overflow-x:hidden;
+background-image:radial-gradient(circle at 50% -10%,#1b2430 0,transparent 55%),repeating-linear-gradient(0deg,transparent 0 47px,#ffffff05 47px 48px)}
+a{color:var(--amber)}
+img{max-width:100%;display:block}
+.disp{font-family:var(--display);font-stretch:condensed;text-transform:uppercase;letter-spacing:.05em;line-height:1}
+header.bar{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:14px;justify-content:space-between;padding:10px 18px;background:rgba(9,11,14,.9);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.bar .brand{font-size:12px;letter-spacing:.2em;color:var(--dim)}
+header.bar .brand a{color:var(--ink);text-decoration:none}
+header.bar .brand a:hover,header.bar .brand a:focus-visible{color:var(--amber)}
+header.bar nav{display:flex;gap:14px;flex-wrap:wrap}
+header.bar nav a{color:var(--ink);text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+header.bar nav a:hover,header.bar nav a:focus-visible{color:var(--amber)}
+section{padding:60px 18px;max-width:1160px;margin:0 auto}
+h2.sec{font-size:clamp(28px,5vw,46px);margin:0 0 6px}
+h2.sec span{color:var(--amber)}
+.sub{color:var(--dim);margin:10px 0 26px;font-size:13px;letter-spacing:.06em}
+/* hero */
+#landing{max-width:none;padding:48px 18px 56px}
+#landing .inner{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center}
+.kicker{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass)}
+#landing h1{font-size:clamp(46px,9.5vw,112px);margin:14px 0 10px;text-shadow:0 0 40px rgba(255,138,31,.25)}
+#landing h1 span{display:block;color:var(--amber)}
+.tagline{font-family:var(--serif);font-style:italic;font-size:clamp(17px,2.2vw,22px);margin:0 0 14px;color:var(--ink)}
+.artist{font-size:14px;letter-spacing:.22em;text-transform:uppercase}
+.artist b{color:var(--brass)}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.stats span{border:1px solid var(--line);background:var(--bg2);padding:4px 10px;font-size:12px;letter-spacing:.1em;color:var(--dim)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{font-family:var(--mono);background:transparent;color:var(--amber);border:1px solid var(--amber);padding:12px 22px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;font-size:13px;text-decoration:none;display:inline-block}
+.btn:hover,.btn:focus-visible{background:var(--amber);color:var(--bg);outline:none}
+.btn.solid{background:var(--amber);color:var(--bg);font-weight:700}
+.btn.solid:hover,.btn.solid:focus-visible{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.dlnote{display:block;font-size:11px;color:var(--dim);letter-spacing:.06em;margin-top:6px}
+.fiction{border:1px solid var(--line);border-left:4px solid var(--brass);background:rgba(217,164,65,.07);padding:12px 14px;margin:22px 0 0;font-size:12.5px;line-height:1.55;max-width:34rem}
+.fiction b{color:var(--brass);letter-spacing:.16em}
+/* barometer cover */
+.baro{position:relative;width:min(100%,520px);aspect-ratio:1;margin:0 auto}
+.baro svg.ring{position:absolute;inset:0;width:100%;height:100%}
+.baro .face{position:absolute;inset:13.5%;border-radius:50%;overflow:hidden;border:3px solid #0a0a0a;box-shadow:0 0 0 6px #3a3328,0 0 0 8px #0a0a0a,0 0 80px rgba(255,138,31,.28),inset 0 0 40px #000}
+.baro .face img{width:100%;height:100%;object-fit:cover}
+.baro .face::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.14),transparent 40%);pointer-events:none}
+.baro .needle{transform-origin:50% 50%;transition:transform .9s cubic-bezier(.2,1.6,.4,1)}
+/* player */
+#listen{max-width:1160px}
+.deck{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;align-items:start;border:1px solid var(--line);background:linear-gradient(180deg,var(--bg3),var(--bg2));padding:22px}
+.gauge{width:100%;max-width:340px;margin:0 auto}
+.gauge svg{width:100%;height:auto;display:block}
+.gauge .readout{text-align:center;font-size:12px;letter-spacing:.2em;color:var(--dim);margin-top:-4px}
+.gauge .readout b{color:var(--amber);font-size:20px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.gneedle{transform-origin:170px 170px;transition:transform .35s linear}
+.now{min-width:0}
+.now .nn{font-size:11px;letter-spacing:.22em;color:var(--brass)}
+.now h3{font-size:clamp(26px,4.5vw,40px);margin:4px 0 4px;overflow-wrap:anywhere}
+.now .by{font-size:12px;color:var(--dim);letter-spacing:.08em;min-height:1.6em}
+.trace{margin:14px 0 6px;position:relative;cursor:pointer;touch-action:none}
+.trace svg{width:100%;height:96px;display:block;background:#0b0f14;border:1px solid var(--line)}
+.trace .ph{stroke:var(--ink);stroke-width:1.5}
+.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
+.cbtn{min-width:46px;min-height:46px;border:1px solid var(--amber);background:transparent;color:var(--amber);font-family:var(--mono);font-size:16px;cursor:pointer}
+.cbtn:hover,.cbtn:focus-visible{background:var(--amber);color:var(--bg);outline:none}
+.cbtn.play{min-width:70px;background:var(--amber);color:var(--bg);font-weight:700}
+.cbtn.play:hover,.cbtn.play:focus-visible{background:var(--ink);border-color:var(--ink)}
+.time{font-variant-numeric:tabular-nums;font-size:13px;color:var(--dim);min-width:92px}
+.seek{flex:1 1 150px;min-width:120px;accent-color:var(--amber)}
+.vol{width:80px;accent-color:var(--amber)}
+.msg{min-height:1.4em;font-size:12px;color:var(--red);margin-top:6px}
+.cont{font-size:12px;color:var(--dim);display:flex;gap:6px;align-items:center}
+ol.tl{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--line)}
+ol.tl li{border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+ol.tl li.cur{background:linear-gradient(90deg,rgba(255,138,31,.14),transparent)}
+.tbtn{flex:1;min-width:0;display:grid;grid-template-columns:30px 48px minmax(0,1fr) 92px 44px;gap:12px;align-items:center;background:none;border:0;color:inherit;font:inherit;text-align:left;padding:8px 6px;cursor:pointer}
+.tbtn:hover .tt,.tbtn:focus-visible .tt{color:var(--amber)}
+.tbtn:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
+.tn{color:var(--dim);font-size:13px;font-variant-numeric:tabular-nums}
+li.cur .tn{color:var(--amber)}
+.tbtn img{width:48px;height:48px;object-fit:cover;border:1px solid var(--line)}
+.tt{font-family:var(--display);font-stretch:condensed;text-transform:uppercase;letter-spacing:.05em;font-size:19px;line-height:1.15;overflow-wrap:anywhere}
+li.cur .tt{color:var(--amber)}
+.tt small{display:block;font-family:var(--mono);text-transform:none;letter-spacing:.02em;font-size:11px;color:var(--dim)}
+.spark{width:92px;height:30px;display:block}
+.td{font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums;text-align:right}
+.tdl{font-size:11px;letter-spacing:.1em;color:var(--dim);padding:8px 10px;text-decoration:none;border:1px solid transparent;white-space:nowrap}
+.tdl:hover,.tdl:focus-visible{color:var(--amber);border-color:var(--amber);outline:none}
+/* notes */
+.arch{font-family:var(--serif);font-size:clamp(17px,2vw,20px);line-height:1.65;max-width:46rem}
+.arch p{margin:0 0 1em}
+.states{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0 8px}
+.state{border:1px solid var(--line);background:var(--bg2);padding:16px}
+.state .sv{height:56px;margin-bottom:8px}
+.state h3{margin:0 0 4px;font-size:22px;color:var(--amber)}
+.state p{margin:0;font-size:13px;color:var(--dim);line-height:1.5}
+.genres{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.genres span{border:1px solid var(--brass);color:var(--brass);padding:3px 10px;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.credits{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.cc{border:1px solid var(--line);background:var(--bg2);padding:16px}
+.cc h3{margin:0 0 4px;font-size:22px;color:var(--ink)}
+.cc .role{font-size:12px;letter-spacing:.06em;color:var(--dim);margin:0}
+.cc .role b{color:var(--amber);font-weight:400}
+.mainc{border:1px solid var(--amber);background:rgba(255,138,31,.06);padding:18px;margin-bottom:16px;max-width:46rem}
+.mainc p{margin:.2em 0}
+footer{border-top:1px solid var(--line);padding:30px 18px 60px;color:var(--dim);font-size:12.5px}
+footer .in{max-width:1160px;margin:0 auto}
+footer p{margin:.4em 0;max-width:50rem}
+footer b{color:var(--brass);letter-spacing:.14em}
+:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+@media (max-width:860px){
+ #landing .inner{grid-template-columns:1fr;gap:28px}
+ .baro{order:-1;width:min(86%,420px)}
+ .deck{grid-template-columns:1fr;padding:14px}
+ .states{grid-template-columns:1fr}
+ section{padding:44px 14px}
+}
+@media (max-width:560px){
+ .tbtn{grid-template-columns:24px 44px minmax(0,1fr) 40px;gap:8px}
+ .tbtn img{width:44px;height:44px}
+ .tbtn .spark{display:none}
+ .tdl{padding:8px 4px}
+ header.bar .ps{display:none}
+ header.bar{padding:10px 12px;gap:8px}
+ header.bar nav{gap:10px;flex-wrap:nowrap}
+ header.bar nav a{font-size:11px;letter-spacing:.1em}
+ header.bar .brand{font-size:11px;letter-spacing:.1em;white-space:nowrap}
+ .vol{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="bar"><span class="brand"><a href="https://zanzietattoos-bit.github.io/signal-archive/" id="back">&larr; SIGNAL ARCHIVE</a><span class="ps"> · PRESSURE SYSTEM</span></span>
+<nav aria-label="Sections"><a href="#listen">Listen</a><a href="#notes">Liner notes</a><a href="#credits">Credits</a></nav></header>
+
+<section id="landing"><div class="inner">
+ <div>
+  <div class="kicker">Operation: Magnum Opus · winning album</div>
+  <h1 class="disp">Pressure<span>System</span></h1>
+  <p class="tagline">Energy accumulates. It transforms. It lets go.</p>
+  <div class="artist">by <b>The Fare Evaders</b></div>
+  <div class="stats"><span>12 tracks</span><span id="totdur"></span><span>industrial hip-hop · psychedelic soul · progressive metal · experimental electronics</span></div>
+  <div class="cta">
+   <a class="btn solid" href="#listen" id="enterBtn">Start listening</a>
+   <a class="btn" href="https://github.com/zanzietattoos-bit/sa-pressure-system/releases/download/v1/PRESSURE_SYSTEM_The_Fare_Evaders.zip" id="dlTop" download>Download album (zip)</a>
+  </div>
+  <span class="dlnote">12 MP3s, cover art and a README · 105.0 MB</span>
+  <div class="fiction" role="note"><b>AI-ASSISTED MUSIC.</b> Written and produced by Rook Anvil. Music generated with Suno. The album has no fictional narrative: it is organised around a single idea, energy, and what it does.</div>
+ </div>
+ <div class="baro" aria-hidden="false">
+  <svg class="ring" viewBox="0 0 520 520" role="img" aria-label="Barometer dial around the album cover">
+   <defs><linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b5a35"/><stop offset=".5" stop-color="#d9a441"/><stop offset="1" stop-color="#4b3d22"/></linearGradient></defs>
+   <circle cx="260" cy="260" r="256" fill="#111418" stroke="url(#br)" stroke-width="6"/>
+   <circle cx="260" cy="260" r="243" fill="none" stroke="#2a323d" stroke-width="1"/>
+   <g id="ticks"></g>
+   <g id="ringlabels" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="2" fill="#98a0ab" text-anchor="middle"></g>
+   <g class="needle" id="heroNeedle" style="transform:rotate(-100deg)"><polygon points="260,26 266,260 254,260" fill="#e5483a"/><circle cx="260" cy="260" r="0" fill="none"/></g>
+  </svg>
+  <div class="face"><img src="assets/art/cover.jpg" alt="Album cover: a scarred, bearded man in goggles and a worn leather coat, flanked by a fox-faced figure, a glowing blue hologram woman and three masked robots, against an orange arch" width="1000" height="1000"></div>
+ </div>
+</div></section>
+
+<section id="listen">
+ <h2 class="sec disp">The <span>gauge</span> room</h2>
+ <p class="sub">The needle reads each track's real loudness, second by second. The trace under the title is the whole song's pressure curve: tap it to jump.</p>
+ <div class="deck">
+  <div class="gauge">
+   <svg viewBox="0 0 340 200" role="img" aria-label="Pressure gauge showing the current track's energy">
+    <defs><linearGradient id="arc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fd3e8"/><stop offset=".55" stop-color="#d9a441"/><stop offset=".8" stop-color="#ff8a1f"/><stop offset="1" stop-color="#e5483a"/></linearGradient></defs>
+    <path d="M30 230 A140 140 0 0 1 310 230" fill="none" stroke="#1d242d" stroke-width="22" transform="translate(0,-60)"/>
+    <path id="garc" d="M30 230 A140 140 0 0 1 310 230" fill="none" stroke="url(#arc)" stroke-width="12" transform="translate(0,-60)"/>
+    <g id="gticks" transform="translate(0,-60)"></g>
+    <g transform="translate(0,-60)"><g class="gneedle" id="gneedle" style="transform:rotate(-90deg)"><polygon points="170,38 175,170 165,170" fill="#ece7dc"/></g><circle cx="170" cy="170" r="11" fill="#d9a441" stroke="#0a0a0a" stroke-width="3"/></g>
+    <text x="30" y="188" fill="#98a0ab" font-size="11" font-family="ui-monospace,monospace" text-anchor="middle">LOW</text>
+    <text x="310" y="188" fill="#e5483a" font-size="11" font-family="ui-monospace,monospace" text-anchor="middle">RELEASE</text>
+   </svg>
+   <div class="readout">PRESSURE <b id="psi">0</b> / 100</div>
+  </div>
+  <div class="now">
+   <div class="nn" id="nn">TRACK 01 OF 12</div>
+   <h3 class="disp" id="ntitle">Load Bearing</h3>
+   <div class="by" id="nby"></div>
+   <div class="trace" id="trace" role="slider" tabindex="0" aria-label="Seek within track" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><svg id="tsvg" viewBox="0 0 600 96" preserveAspectRatio="none"><path id="tfill" d="" fill="rgba(255,138,31,.22)"/><path id="tline" d="" fill="none" stroke="#ff8a1f" stroke-width="1.6" vector-effect="non-scaling-stroke"/><line class="ph" id="tph" x1="0" x2="0" y1="0" y2="96" vector-effect="non-scaling-stroke"/></svg></div>
+   <div class="controls">
+    <button class="cbtn" id="prev" aria-label="Previous track"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+    <button class="cbtn play" id="play" aria-label="Play"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>
+    <button class="cbtn" id="next" aria-label="Next track"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+    <span class="time" id="time">0:00 / 0:00</span>
+    <input class="seek" id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+    <input class="vol" id="vol" type="range" min="0" max="100" value="100" aria-label="Volume">
+   </div>
+   <label class="cont"><input type="checkbox" id="auto" checked> Continue to the next track</label>
+   <div class="msg" id="msg" role="status" aria-live="polite"></div>
+  </div>
+ </div>
+ <audio id="au" preload="none"></audio>
+ <ol class="tl" id="tl"></ol>
+ <p style="margin-top:22px"><a class="btn solid" href="https://github.com/zanzietattoos-bit/sa-pressure-system/releases/download/v1/PRESSURE_SYSTEM_The_Fare_Evaders.zip" id="dlList" download>Download the album (zip)</a><span class="dlnote">12 MP3s at 320 kbps, cover art and a README · 105.0 MB · hosted as a GitHub release asset</span></p>
+</section>
+
+<section id="notes">
+ <h2 class="sec disp">Liner <span>notes</span></h2>
+ <p class="sub">Accumulate · transform · release</p>
+ <div class="arch">
+  <p>PRESSURE SYSTEM won OPERATION: MAGNUM OPUS, a council of AI creative participants (Elias, Claude, Veyr, Opal, Tinsley and The Unborn) whose work was relayed by Rook. Rook approved it on 9 December 2026 after listening to the full album.</p>
+  <p>Elias wrote the challenger architecture. The album is organised around energy accumulating, transforming and releasing. There is no fictional narrative: the shape of the record is the story.</p>
+ </div>
+ <div class="states">
+  <div class="state"><svg class="sv" viewBox="0 0 200 56" aria-hidden="true"><path d="M0 50 L30 48 L60 44 L90 38 L120 28 L150 16 L200 6" fill="none" stroke="#8fd3e8" stroke-width="3"/></svg><h3 class="disp">Accumulate</h3><p>Energy builds, held in place and loaded until something has to give.</p></div>
+  <div class="state"><svg class="sv" viewBox="0 0 200 56" aria-hidden="true"><path d="M0 40 C25 4 45 4 70 28 S115 52 140 24 S180 4 200 20" fill="none" stroke="#d9a441" stroke-width="3"/></svg><h3 class="disp">Transform</h3><p>The same energy changes form: from weight to motion, from noise to something that moves.</p></div>
+  <div class="state"><svg class="sv" viewBox="0 0 200 56" aria-hidden="true"><path d="M0 6 L70 10 L100 12 L110 46 L130 52 L200 54" fill="none" stroke="#e5483a" stroke-width="3"/></svg><h3 class="disp">Release</h3><p>It lets go, and the room gets quiet.</p></div>
+ </div>
+ <div class="genres"><span>industrial hip-hop</span><span>psychedelic soul</span><span>progressive metal</span><span>experimental electronics</span></div>
+</section>
+
+<section id="credits">
+ <h2 class="sec disp">The <span>council</span></h2>
+ <p class="sub">Who did what</p>
+ <div class="mainc"><p><b style="color:var(--amber)">THE FARE EVADERS</b></p><p>Written and produced by <b>Rook Anvil</b>. Music generated with Suno.</p></div>
+ <div class="credits">
+  <article class="cc"><h3 class="disp">Elias</h3><p class="role"><b>Challenger architecture.</b> Designed the structure the album is built on.</p></article>
+  <article class="cc"><h3 class="disp">Claude</h3><p class="role"><b>Tracks 10 and 11.</b> Southerly and Last One Awake.</p></article>
+  <article class="cc"><h3 class="disp">Veyr</h3><p class="role"><b>Track 08.</b> Bleed the Line.</p></article>
+  <article class="cc"><h3 class="disp">Opal</h3><p class="role"><b>Track 06.</b> Ballast.</p></article>
+  <article class="cc"><h3 class="disp">The Unborn</h3><p class="role"><b>Concept for track 07.</b> Plumb Line.</p></article>
+  <article class="cc"><h3 class="disp">Tinsley</h3><p class="role"><b>Four-state energy framework.</b></p></article>
+ </div>
+</section>
+
+<footer><div class="in">
+ <p><b>AI-ASSISTED.</b> Music generated with Suno. Written and produced by Rook Anvil. Part of the Signal Archive.</p>
+ <p>Masters are normalised to about -14.5 LUFS integrated, with true peaks below -1 dBTP, and delivered as 320 kbps MP3.</p>
+ <p>This page is unlisted and asks search engines not to index it. It stores nothing on your device and loads nothing from other sites.</p>
+</div></footer>
+
+<script>
+const D={"tracks":[{"n":1,"nn":"01","title":"Load Bearing","dur":209.64,"mp3":"assets/audio/01_load-bearing.mp3","art":"assets/art/track-01.jpg","credit":""},{"n":2,"nn":"02","title":"The Price Is the Price","dur":202.44,"mp3":"assets/audio/02_the-price-is-the-price.mp3","art":"assets/art/track-02.jpg","credit":""},{"n":3,"nn":"03","title":"Velvet Animal","dur":209.11,"mp3":"assets/audio/03_velvet-animal.mp3","art":"assets/art/track-03.jpg","credit":""},{"n":4,"nn":"04","title":"Wrong Side of Infinity","dur":195.43,"mp3":"assets/audio/04_wrong-side-of-infinity.mp3","art":"assets/art/track-04.jpg","credit":""},{"n":5,"nn":"05","title":"Teeth in the Speakers","dur":215.9,"mp3":"assets/audio/05_teeth-in-the-speakers.mp3","art":"assets/art/track-05.jpg","credit":""},{"n":6,"nn":"06","title":"Ballast","dur":220.82,"mp3":"assets/audio/06_ballast.mp3","art":"assets/art/track-06.jpg","credit":"Opal"},{"n":7,"nn":"07","title":"Plumb Line","dur":209.4,"mp3":"assets/audio/07_plumb-line.mp3","art":"assets/art/track-07.jpg","credit":"Concept: The Unborn"},{"n":8,"nn":"08","title":"Bleed the Line","dur":203.98,"mp3":"assets/audio/08_bleed-the-line.mp3","art":"assets/art/track-08.jpg","credit":"Veyr"},{"n":9,"nn":"09","title":"Beautiful Malfunction","dur":216.7,"mp3":"assets/audio/09_beautiful-malfunction.mp3","art":"assets/art/track-09.jpg","credit":""},{"n":10,"nn":"10","title":"Southerly","dur":239.4,"mp3":"assets/audio/10_southerly.mp3","art":"assets/art/track-10.jpg","credit":"Claude"},{"n":11,"nn":"11","title":"Last One Awake","dur":223.87,"mp3":"assets/audio/11_last-one-awake.mp3","art":"assets/art/track-11.jpg","credit":"Claude"},{"n":12,"nn":"12","title":"No Pressure Left","dur":239.88,"mp3":"assets/audio/12_no-pressure-left.mp3","art":"assets/art/track-12.jpg","credit":""}],"env":[[0.34,0.29,0.25,0.18,0.17,0.15,0.15,0.18,0.17,0.18,0.19,0.26,0.3,0.43,0.48,0.46,0.32,0.23,0.21,0.22,0.35,0.52,0.6,0.5,0.33,0.23,0.23,0.39,0.48,0.53,0.52,0.61,0.61,0.6,0.58,0.55,0.48,0.45,0.58,0.65,0.63,0.61,0.57,0.55,0.53,0.57,0.56,0.5,0.52,0.54,0.54,0.51,0.56,0.54,0.45,0.4,0.5,0.61,0.7,0.71,0.72,0.71,0.73,0.73,0.72,0.71,0.72,0.71,0.72,0.71,0.63,0.53,0.49,0.61,0.68,0.67,0.64,0.65,0.65,0.64,0.64,0.64,0.62,0.65,0.66,0.66,0.63,0.64,0.64,0.64,0.65,0.64,0.6,0.59,0.63,0.62,0.61,0.63,0.65,0.6,0.57,0.61,0.63,0.63,0.64,0.67,0.64,0.61,0.62,0.58,0.52,0.55,0.61,0.64,0.6,0.66,0.71,0.8,0.86,0.91,0.9,0.87,0.9,0.89,0.89,0.9,0.88,0.89,0.87,0.9,0.88,0.88,0.86,0.73,0.58,0.43,0.47,0.48,0.48,0.47,0.49,0.52,0.51,0.59,0.66,0.74,0.64,0.64,0.62,0.69,0.69,0.69,0.69,0.67,0.69,0.7,0.71,0.7,0.7,0.7,0.68,0.69,0.67,0.62,0.58,0.63,0.62,0.59,0.56,0.52,0.48,0.42,0.52,0.53,0.5,0.5,0.64,0.79,0.82,0.81,0.82,0.83,0.83,0.83,0.83,0.81,0.82,0.82,0.78,0.7,0.69,0.63,0.73,0.79,0.83,0.84,0.9,1.0,0.97,0.84,0.79,0.84,0.87,0.82,0.84,0.88,0.9,0.59,0.29],[0.82,0.69,0.5,0.3,0.39,0.58,0.76,0.61,0.44,0.33,0.5,0.67,0.72,0.61,0.5,0.54,0.66,0.75,0.7,0.58,0.52,0.61,0.72,0.75,0.64,0.53,0.49,0.58,0.68,0.71,0.61,0.5,0.57,0.65,0.74,0.64,0.52,0.47,0.58,0.69,0.66,0.54,0.34,0.46,0.61,0.86,0.75,0.53,0.37,0.5,0.72,0.82,0.66,0.52,0.49,0.67,0.84,0.81,0.67,0.51,0.62,0.78,0.88,0.7,0.49,0.4,0.6,0.78,0.8,0.65,0.52,0.58,0.73,0.83,0.74,0.6,0.48,0.61,0.75,0.84,0.69,0.52,0.53,0.67,0.82,0.75,0.58,0.4,0.53,0.7,0.86,0.73,0.56,0.46,0.63,0.8,0.82,0.63,0.42,0.52,0.72,0.9,0.7,0.47,0.34,0.55,0.78,0.83,0.65,0.43,0.48,0.68,0.89,0.78,0.54,0.39,0.58,0.84,0.96,0.73,0.45,0.39,0.65,0.96,1.0,0.99,0.86,0.86,0.94,1.0,1.0,0.95,0.79,0.54,0.26,0.15,0.18,0.2,0.19,0.17,0.18,0.16,0.43,0.74,1.0,1.0,0.96,0.76,0.56,0.53,0.72,0.93,0.85,0.67,0.49,0.62,0.79,0.93,0.76,0.5,0.27,0.24,0.49,0.74,0.93,0.71,0.4,0.33,0.58,0.9,0.87,0.64,0.41,0.52,0.77,0.98,0.87,0.63,0.45,0.61,0.86,0.99,0.82,0.6,0.6,0.77,1.0,1.0,0.97,0.85,0.86,0.95,1.0,1.0,0.92,0.87,0.89,0.93,0.95,0.87,0.65,0.44],[0.01,0.1,0.16,0.2,0.23,0.22,0.2,0.18,0.2,0.22,0.33,0.46,0.59,0.57,0.56,0.58,0.61,0.61,0.56,0.52,0.53,0.6,0.61,0.61,0.54,0.52,0.52,0.58,0.58,0.53,0.48,0.45,0.42,0.5,0.61,0.71,0.66,0.65,0.68,0.66,0.65,0.6,0.61,0.64,0.67,0.67,0.61,0.63,0.63,0.65,0.61,0.65,0.64,0.66,0.68,0.71,0.73,0.71,0.69,0.68,0.71,0.74,0.77,0.78,0.78,0.73,0.64,0.6,0.6,0.65,0.6,0.61,0.64,0.67,0.63,0.61,0.62,0.65,0.61,0.43,0.35,0.41,0.63,0.7,0.64,0.62,0.59,0.66,0.7,0.78,0.75,0.7,0.68,0.66,0.7,0.68,0.69,0.61,0.63,0.67,0.76,0.71,0.68,0.68,0.71,0.71,0.71,0.69,0.68,0.67,0.68,0.73,0.74,0.76,0.75,0.76,0.77,0.8,0.77,0.77,0.76,0.79,0.8,0.81,0.8,0.75,0.75,0.73,0.75,0.77,0.8,0.84,0.84,0.84,0.83,0.78,0.74,0.65,0.67,0.68,0.73,0.69,0.67,0.7,0.74,0.79,0.79,0.82,0.8,0.72,0.7,0.71,0.78,0.5,0.33,0.15,0.2,0.39,0.55,0.76,0.78,0.8,0.81,0.76,0.76,0.72,0.71,0.73,0.79,0.84,0.81,0.83,0.82,0.84,0.84,0.82,0.78,0.78,0.77,0.8,0.78,0.83,0.86,0.86,0.86,0.87,0.91,0.93,0.94,0.93,0.91,0.9,0.86,0.86,0.86,0.87,0.89,0.91,0.92,0.92,0.94,0.95,0.88,0.45,0.0,0.0,0.0,0.0,0.0],[0.23,0.27,0.3,0.34,0.35,0.31,0.23,0.17,0.14,0.29,0.5,0.72,0.79,0.79,0.72,0.72,0.69,0.75,0.71,0.72,0.75,0.75,0.67,0.69,0.67,0.73,0.71,0.71,0.74,0.73,0.67,0.68,0.67,0.72,0.68,0.68,0.69,0.71,0.63,0.66,0.63,0.71,0.68,0.68,0.71,0.7,0.6,0.63,0.63,0.75,0.71,0.7,0.72,0.74,0.67,0.68,0.65,0.71,0.69,0.72,0.76,0.75,0.66,0.68,0.65,0.73,0.69,0.7,0.71,0.72,0.61,0.63,0.61,0.71,0.67,0.66,0.7,0.71,0.63,0.65,0.61,0.7,0.67,0.67,0.69,0.73,0.68,0.71,0.67,0.75,0.71,0.71,0.74,0.75,0.66,0.69,0.67,0.79,0.76,0.7,0.73,0.72,0.74,0.75,0.71,0.78,0.78,0.83,0.87,0.84,0.83,0.85,0.87,0.86,0.86,0.87,0.84,0.71,0.53,0.45,0.42,0.52,0.59,0.53,0.57,0.49,0.52,0.53,0.6,0.75,0.69,0.71,0.73,0.75,0.65,0.66,0.63,0.73,0.69,0.7,0.74,0.75,0.66,0.68,0.65,0.76,0.71,0.71,0.55,0.38,0.2,0.21,0.14,0.16,0.14,0.2,0.2,0.18,0.14,0.1,0.14,0.35,0.63,0.8,0.86,0.83,0.73,0.74,0.72,0.82,0.78,0.78,0.81,0.83,0.75,0.77,0.74,0.84,0.82,0.83,0.86,0.84,0.71,0.73,0.71,0.83,0.79,0.79,0.84,0.84,0.69,0.63,0.58,0.54,0.37],[0.0,0.0,0.0,0.08,0.16,0.11,0.04,0.0,0.0,0.08,0.18,0.24,0.23,0.23,0.24,0.27,0.28,0.25,0.3,0.37,0.48,0.49,0.49,0.5,0.5,0.52,0.5,0.49,0.49,0.5,0.55,0.49,0.42,0.38,0.43,0.51,0.52,0.52,0.5,0.49,0.49,0.45,0.42,0.39,0.44,0.46,0.44,0.37,0.38,0.45,0.53,0.52,0.46,0.44,0.46,0.54,0.49,0.46,0.44,0.49,0.53,0.51,0.48,0.43,0.46,0.52,0.49,0.48,0.49,0.56,0.56,0.57,0.54,0.53,0.52,0.53,0.57,0.57,0.58,0.57,0.58,0.6,0.58,0.56,0.56,0.61,0.64,0.64,0.62,0.6,0.6,0.62,0.63,0.63,0.6,0.58,0.57,0.57,0.57,0.57,0.57,0.59,0.6,0.6,0.58,0.56,0.54,0.55,0.55,0.56,0.57,0.6,0.61,0.62,0.62,0.64,0.61,0.62,0.61,0.64,0.65,0.64,0.65,0.65,0.65,0.64,0.65,0.61,0.6,0.59,0.63,0.66,0.65,0.64,0.63,0.64,0.68,0.63,0.6,0.6,0.69,0.74,0.76,0.76,0.68,0.58,0.49,0.46,0.56,0.63,0.65,0.63,0.65,0.73,0.73,0.67,0.62,0.6,0.68,0.73,0.79,0.8,0.82,0.82,0.82,0.82,0.81,0.82,0.83,0.78,0.69,0.66,0.7,0.78,0.79,0.77,0.71,0.65,0.65,0.68,0.68,0.69,0.71,0.76,0.78,0.7,0.63,0.49,0.44,0.51,0.55,0.62,0.53,0.61,0.7,0.8,0.84,0.85,0.86,0.87,0.88,0.88,0.88,0.87,0.87,0.87,0.88,0.87,0.87,0.88,0.89,0.88,0.87,0.84,0.83],[0.0,0.0,0.0,0.08,0.42,0.45,0.43,0.39,0.39,0.41,0.42,0.41,0.39,0.39,0.38,0.44,0.46,0.46,0.42,0.43,0.17,0.19,0.21,0.44,0.41,0.42,0.25,0.23,0.22,0.46,0.38,0.37,0.39,0.46,0.46,0.49,0.5,0.46,0.49,0.51,0.52,0.54,0.57,0.6,0.54,0.54,0.53,0.56,0.58,0.6,0.58,0.58,0.58,0.56,0.55,0.49,0.52,0.5,0.49,0.37,0.35,0.45,0.59,0.62,0.64,0.58,0.59,0.6,0.61,0.61,0.62,0.61,0.6,0.61,0.62,0.62,0.58,0.61,0.58,0.6,0.6,0.61,0.61,0.61,0.67,0.71,0.72,0.57,0.35,0.12,0.3,0.52,0.78,0.78,0.78,0.76,0.73,0.67,0.64,0.62,0.62,0.61,0.61,0.62,0.61,0.62,0.62,0.63,0.64,0.64,0.63,0.63,0.62,0.63,0.64,0.65,0.64,0.61,0.63,0.65,0.66,0.68,0.67,0.66,0.65,0.67,0.67,0.67,0.66,0.63,0.57,0.54,0.53,0.56,0.57,0.61,0.62,0.66,0.68,0.68,0.68,0.69,0.7,0.71,0.72,0.74,0.73,0.76,0.76,0.76,0.75,0.75,0.76,0.76,0.76,0.75,0.73,0.72,0.76,0.79,0.83,0.79,0.69,0.63,0.63,0.7,0.72,0.71,0.71,0.71,0.73,0.74,0.76,0.78,0.76,0.69,0.6,0.58,0.58,0.6,0.6,0.58,0.57,0.58,0.63,0.66,0.69,0.73,0.76,0.78,0.79,0.79,0.79,0.79,0.78,0.8,0.82,0.87,0.88,0.9,0.88,0.86,0.85,0.86,0.87,0.88,0.89,0.82,0.74,0.67,0.66,0.67,0.66,0.62,0.54,0.52,0.52,0.49,0.31,0.14],[0.52,0.56,0.56,0.51,0.35,0.18,0.25,0.37,0.5,0.46,0.35,0.22,0.28,0.41,0.57,0.6,0.6,0.61,0.5,0.54,0.56,0.61,0.6,0.56,0.5,0.46,0.49,0.58,0.58,0.58,0.54,0.42,0.43,0.42,0.56,0.57,0.49,0.31,0.31,0.48,0.72,0.73,0.73,0.67,0.64,0.65,0.68,0.75,0.73,0.73,0.65,0.65,0.68,0.75,0.75,0.75,0.67,0.52,0.47,0.39,0.34,0.32,0.25,0.28,0.31,0.56,0.72,0.65,0.63,0.58,0.6,0.61,0.68,0.73,0.72,0.65,0.52,0.45,0.52,0.68,0.77,0.78,0.77,0.75,0.73,0.71,0.74,0.73,0.77,0.65,0.62,0.61,0.73,0.82,0.8,0.75,0.63,0.6,0.66,0.78,0.76,0.76,0.65,0.64,0.62,0.68,0.75,0.76,0.78,0.71,0.64,0.67,0.72,0.75,0.73,0.57,0.47,0.46,0.64,0.79,0.8,0.8,0.72,0.7,0.72,0.76,0.79,0.8,0.76,0.72,0.69,0.73,0.82,0.79,0.82,0.72,0.71,0.7,0.68,0.55,0.34,0.15,0.0,0.0,0.0,0.04,0.0,0.0,0.05,0.2,0.45,0.64,0.8,0.82,0.79,0.75,0.7,0.73,0.8,0.83,0.82,0.77,0.75,0.74,0.77,0.82,0.8,0.79,0.75,0.73,0.76,0.83,0.85,0.83,0.78,0.76,0.75,0.78,0.84,0.82,0.8,0.74,0.71,0.72,0.78,0.86,0.84,0.8,0.75,0.71,0.73,0.69,0.59,0.48,0.4,0.35,0.46,0.61,0.76,0.69,0.66,0.57,0.42,0.18,0.0,0.0,0.0,0.0,0.0],[0.23,0.31,0.4,0.36,0.39,0.44,0.52,0.55,0.47,0.24,0.02,0.0,0.0,0.08,0.53,0.65,0.55,0.65,0.64,0.6,0.53,0.67,0.67,0.56,0.58,0.68,0.69,0.54,0.57,0.62,0.67,0.63,0.63,0.62,0.58,0.64,0.74,0.82,0.78,0.78,0.78,0.8,0.79,0.75,0.63,0.48,0.49,0.57,0.57,0.47,0.53,0.54,0.58,0.53,0.63,0.59,0.54,0.54,0.58,0.53,0.43,0.51,0.56,0.49,0.42,0.56,0.73,0.82,0.8,0.83,0.83,0.84,0.85,0.8,0.81,0.78,0.84,0.83,0.87,0.83,0.78,0.62,0.5,0.52,0.57,0.56,0.46,0.54,0.56,0.54,0.49,0.56,0.54,0.43,0.48,0.57,0.63,0.56,0.62,0.61,0.6,0.57,0.64,0.62,0.58,0.6,0.64,0.63,0.58,0.68,0.74,0.82,0.79,0.85,0.87,0.88,0.88,0.87,0.88,0.87,0.87,0.87,0.9,0.94,0.87,0.79,0.66,0.6,0.59,0.61,0.59,0.63,0.71,0.83,0.84,0.83,0.84,0.87,0.88,0.9,0.78,0.71,0.73,0.84,0.82,0.76,0.8,0.79,0.79,0.76,0.86,0.8,0.76,0.72,0.63,0.48,0.39,0.46,0.48,0.52,0.64,0.71,0.58,0.57,0.66,0.68,0.53,0.56,0.72,0.86,0.87,0.87,0.94,0.88,0.9,0.91,0.96,0.94,0.91,0.88,0.67,0.46,0.32,0.59,0.69,0.8,0.73,0.83,0.79,0.74,0.73,0.82,0.8,0.72,0.75,0.75,0.78,0.75,0.88,0.94,0.94,0.88,0.85],[0.0,0.07,0.21,0.29,0.26,0.23,0.22,0.2,0.22,0.15,0.23,0.33,0.56,0.63,0.68,0.65,0.65,0.63,0.6,0.61,0.67,0.69,0.66,0.58,0.58,0.62,0.65,0.65,0.59,0.58,0.58,0.6,0.6,0.57,0.59,0.57,0.6,0.59,0.62,0.61,0.6,0.58,0.6,0.58,0.55,0.53,0.54,0.56,0.52,0.48,0.46,0.49,0.53,0.58,0.64,0.67,0.65,0.65,0.61,0.64,0.64,0.68,0.7,0.69,0.67,0.66,0.66,0.66,0.64,0.64,0.64,0.67,0.67,0.66,0.66,0.65,0.68,0.69,0.67,0.61,0.54,0.52,0.54,0.58,0.64,0.66,0.69,0.67,0.63,0.59,0.58,0.6,0.61,0.59,0.6,0.59,0.61,0.58,0.54,0.5,0.49,0.53,0.53,0.54,0.57,0.62,0.66,0.67,0.65,0.65,0.65,0.69,0.71,0.71,0.7,0.68,0.67,0.67,0.65,0.65,0.66,0.68,0.69,0.71,0.7,0.72,0.7,0.65,0.58,0.52,0.53,0.54,0.57,0.6,0.61,0.62,0.63,0.67,0.69,0.72,0.73,0.74,0.75,0.76,0.76,0.76,0.76,0.76,0.76,0.76,0.76,0.77,0.78,0.77,0.75,0.67,0.6,0.55,0.59,0.63,0.63,0.6,0.58,0.64,0.7,0.75,0.76,0.76,0.76,0.76,0.78,0.79,0.75,0.65,0.61,0.62,0.61,0.63,0.61,0.66,0.65,0.68,0.71,0.73,0.73,0.73,0.72,0.71,0.67,0.67,0.67,0.7,0.7,0.71,0.7,0.71,0.74,0.74,0.69,0.67,0.68,0.72,0.73,0.74,0.74,0.75,0.73,0.75,0.69,0.68,0.64,0.66,0.7,0.78,0.83,0.83],[0.27,0.29,0.29,0.31,0.29,0.22,0.08,0.0,0.02,0.14,0.16,0.19,0.2,0.24,0.24,0.18,0.12,0.0,0.11,0.36,0.7,0.65,0.57,0.48,0.58,0.68,0.69,0.54,0.42,0.49,0.65,0.66,0.56,0.48,0.53,0.71,0.7,0.58,0.43,0.43,0.64,0.68,0.62,0.49,0.48,0.68,0.69,0.6,0.48,0.45,0.67,0.62,0.62,0.5,0.5,0.67,0.73,0.67,0.5,0.39,0.45,0.37,0.24,0.14,0.07,0.35,0.57,0.73,0.64,0.54,0.67,0.76,0.76,0.68,0.53,0.61,0.71,0.76,0.68,0.57,0.63,0.75,0.78,0.71,0.56,0.58,0.73,0.82,0.75,0.75,0.64,0.83,0.73,0.75,0.58,0.5,0.69,0.76,0.76,0.61,0.52,0.69,0.79,0.81,0.61,0.49,0.61,0.77,0.84,0.87,0.82,0.91,0.85,0.8,0.65,0.55,0.65,0.82,0.79,0.84,0.8,0.9,0.87,0.81,0.69,0.54,0.45,0.27,0.13,0.36,0.67,0.91,0.92,0.87,0.91,0.87,0.84,0.72,0.6,0.68,0.8,0.88,0.93,0.88,0.95,0.92,0.93,0.82,0.65,0.54,0.46,0.41,0.41,0.41,0.43,0.42,0.44,0.42,0.38,0.37,0.42,0.45,0.5,0.5,0.5,0.5,0.48,0.46,0.42,0.34,0.54,0.71,0.99,0.99,0.99,1.0,0.95,0.9,0.76,0.63,0.71,0.83,0.94,0.95,0.94,0.97,0.93,0.91,0.72,0.48,0.5,0.71,0.94,0.99,0.98,1.0,1.0,0.98,0.94,0.83,0.79,0.87,0.98,1.0,1.0,1.0,1.0,1.0,0.95,0.87,0.79,0.61,0.46,0.36,0.29,0.18,0.16,0.14,0.03,0.0,0.0,0.31,0.69,1.0,1.0,1.0,1.0,0.97,0.87,0.75,0.65,0.56,0.46,0.22,0.19,0.17,0.0,0.0,0.0],[0.19,0.3,0.35,0.17,0.0,0.04,0.15,0.41,0.37,0.31,0.16,0.05,0.14,0.36,0.55,0.66,0.65,0.66,0.56,0.46,0.5,0.57,0.65,0.67,0.68,0.61,0.54,0.58,0.64,0.7,0.65,0.69,0.56,0.47,0.49,0.58,0.66,0.54,0.58,0.46,0.39,0.44,0.62,0.87,0.78,0.83,0.65,0.72,0.69,0.8,0.86,0.8,0.84,0.66,0.6,0.58,0.67,0.82,0.75,0.79,0.62,0.68,0.68,0.72,0.75,0.7,0.79,0.58,0.37,0.38,0.52,0.75,0.75,0.83,0.8,0.72,0.69,0.72,0.74,0.76,0.79,0.78,0.66,0.64,0.68,0.73,0.76,0.79,0.78,0.63,0.53,0.6,0.69,0.78,0.78,0.68,0.53,0.33,0.5,0.65,0.88,0.84,0.8,0.78,0.68,0.77,0.79,0.9,0.88,0.83,0.72,0.6,0.65,0.73,0.86,0.86,0.8,0.79,0.68,0.76,0.73,0.85,0.81,0.68,0.56,0.56,0.75,0.84,0.93,0.93,0.82,0.64,0.62,0.72,0.78,0.8,0.79,0.68,0.37,0.16,0.26,0.41,0.41,0.37,0.38,0.45,0.41,0.41,0.43,0.38,0.39,0.42,0.5,0.33,0.38,0.44,0.69,0.64,0.72,0.64,0.61,0.58,0.59,0.69,0.57,0.56,0.37,0.34,0.23,0.21,0.3,0.45,0.52,0.3,0.14,0.15,0.35,0.5,0.55,0.43,0.19,0.04,0.07,0.39,0.58,0.81,0.71,0.79,0.65,0.75,0.75,0.82,0.86,0.78,0.8,0.54,0.3,0.31,0.46,0.81,0.82,0.89,0.78,0.79,0.78,0.81,0.82,0.84,0.9,0.76,0.6,0.36,0.16,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],[0.29,0.35,0.22,0.2,0.15,0.22,0.27,0.14,0.08,0.11,0.23,0.46,0.63,0.72,0.71,0.74,0.54,0.46,0.46,0.6,0.61,0.6,0.57,0.5,0.57,0.64,0.8,0.73,0.73,0.63,0.48,0.54,0.52,0.52,0.48,0.5,0.65,0.73,0.83,0.83,0.8,0.78,0.71,0.68,0.7,0.68,0.56,0.58,0.67,0.69,0.72,0.68,0.8,0.8,0.81,0.79,0.8,0.82,0.83,0.75,0.71,0.68,0.74,0.85,0.83,0.84,0.84,0.86,0.82,0.81,0.77,0.68,0.67,0.73,0.82,0.81,0.83,0.77,0.8,0.81,0.73,0.69,0.69,0.73,0.73,0.67,0.65,0.69,0.77,0.88,0.85,0.79,0.77,0.73,0.65,0.7,0.6,0.64,0.6,0.78,0.76,0.82,0.79,0.84,0.85,0.88,0.91,0.9,0.93,0.9,0.82,0.75,0.67,0.75,0.83,0.92,0.91,0.94,0.95,0.91,0.86,0.79,0.78,0.73,0.81,0.84,0.87,0.93,0.89,0.86,0.84,0.82,0.84,0.82,0.83,0.8,0.73,0.62,0.68,0.73,0.96,0.95,0.95,0.96,1.0,1.0,1.0,0.98,0.95,0.87,0.89,0.94,0.96,0.76,0.54,0.32,0.24,0.21,0.14,0.13,0.12,0.11,0.1,0.09,0.16,0.23,0.24,0.28,0.33,0.4,0.47,0.52,0.52,0.48,0.49,0.52,0.59,0.55,0.68,0.73,0.87,0.88,0.93,0.94,0.94,0.91,0.87,0.81,0.75,0.71,0.75,0.87,0.94,0.95,0.96,0.98,0.97,0.95,0.88,0.84,0.8,0.84,0.9,0.92,0.99,0.98,1.0,0.99,1.0,1.0,0.98,0.94,0.88,0.83,0.55,0.35,0.22,0.27,0.16,0.08,0.08,0.09,0.1,0.18,0.23,0.14,0.05,0.0,0.04,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]]};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=s=>{s=Math.max(0,Math.floor(s+0.001));return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2)};
+const ICO_PLAY='<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>',ICO_PAUSE='<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+const NS='http://www.w3.org/2000/svg';
+/* static dials */
+(function(){
+ var t='',l='';
+ for(var i=0;i<=60;i++){var a=(-135+i*(270/60))*Math.PI/180,big=i%5===0,r1=big?226:232,r2=239;
+  t+='<line x1="'+(260+r1*Math.sin(a)).toFixed(1)+'" y1="'+(260-r1*Math.cos(a)).toFixed(1)+'" x2="'+(260+r2*Math.sin(a)).toFixed(1)+'" y2="'+(260-r2*Math.cos(a)).toFixed(1)+'" stroke="'+(i>=48?'#e5483a':(big?'#ece7dc':'#6e7783'))+'" stroke-width="'+(big?2.4:1.2)+'"/>';}
+ $('#ticks').innerHTML=t;
+ [['LOW',-135],['ACCUMULATE',-70],['TRANSFORM',0],['RELEASE',70]].forEach(function(p){var a=p[1]*Math.PI/180,r=207;
+  l+='<text x="'+(260+r*Math.sin(a)).toFixed(1)+'" y="'+(260-r*Math.cos(a)+4).toFixed(1)+'" transform="rotate('+p[1]+' '+(260+r*Math.sin(a)).toFixed(1)+' '+(260-r*Math.cos(a)).toFixed(1)+')">'+p[0]+'</text>';});
+ $('#ringlabels').innerHTML=l;
+ var g='';
+ for(var j=0;j<=20;j++){var b=(-90+j*9)*Math.PI/180,big2=j%5===0,q1=big2?112:120;
+  g+='<line x1="'+(170+q1*Math.sin(b)).toFixed(1)+'" y1="'+(170-q1*Math.cos(b)).toFixed(1)+'" x2="'+(170+128*Math.sin(b)).toFixed(1)+'" y2="'+(170-128*Math.cos(b)).toFixed(1)+'" stroke="#ece7dc" stroke-opacity="'+(big2?.9:.4)+'" stroke-width="'+(big2?2:1)+'"/>';}
+ $('#gticks').innerHTML=g;
+})();
+$('#totdur').textContent=fmt(D.tracks.reduce((a,t)=>a+t.dur,0))+' total';
+/* sparkline path helper */
+function path(env,w,h,close){var n=env.length,step=Math.max(1,Math.floor(n/120)),pts=[];
+ for(var i=0;i<n;i+=step){var m=0,c=0;for(var k=i;k<Math.min(n,i+step);k++){m+=env[k];c++;}pts.push([i/(n-1)*w,h-4-(m/c)*(h-8)]);}
+ pts.push([w,h-4-env[n-1]*(h-8)]);
+ var d='M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L');
+ return close?d+' L'+w+' '+h+' L0 '+h+' Z':d;}
+const tl=$('#tl');
+D.tracks.forEach(function(t,i){
+ var li=document.createElement('li');li.dataset.i=i;
+ li.innerHTML='<button class="tbtn" type="button" aria-label="Play '+esc(t.title)+'"><span class="tn">'+t.nn+'</span><img src="'+t.art+'" alt="" loading="lazy" width="48" height="48"><span class="tt">'+esc(t.title)+(t.credit?'<small>'+esc(t.credit)+'</small>':'')+'</span><svg class="spark" viewBox="0 0 92 30" preserveAspectRatio="none" aria-hidden="true"><path d="'+path(D.env[i],92,30,false)+'" fill="none" stroke="'+(i===D.tracks.length-1?'#e5483a':'#d9a441')+'" stroke-width="1.4" vector-effect="non-scaling-stroke"/></svg><span class="td">'+fmt(t.dur)+'</span></button><a class="tdl" href="'+t.mp3+'" download aria-label="Download MP3: '+esc(t.title)+'">MP3</a>';
+ li.querySelector('.tbtn').addEventListener('click',function(){load(i,true)});
+ tl.appendChild(li);
+});
+const au=$('#au'),playB=$('#play'),seek=$('#seek'),msg=$('#msg');
+let cur=-1,seeking=false;
+function setNeedle(v){
+ v=Math.max(0,Math.min(1,v));
+ $('#gneedle').style.transform='rotate('+(-90+v*180).toFixed(1)+'deg)';
+ $('#heroNeedle').style.transform='rotate('+(-130+v*260).toFixed(1)+'deg)';
+ $('#psi').textContent=Math.round(v*100);
+}
+function load(i,play){
+ if(i<0||i>=D.tracks.length)return;
+ cur=i;var t=D.tracks[i];msg.textContent='';
+ au.src=t.mp3;au.load();
+ $('#nn').textContent='TRACK '+t.nn+' OF 12';$('#ntitle').textContent=t.title;
+ $('#nby').textContent=t.credit||'The Fare Evaders';
+ $('#tline').setAttribute('d',path(D.env[i],600,96,false));$('#tfill').setAttribute('d',path(D.env[i],600,96,true));
+ $('#tph').setAttribute('x1',0);$('#tph').setAttribute('x2',0);
+ document.querySelectorAll('#tl li').forEach(function(li,k){li.classList.toggle('cur',k===i);var b=li.querySelector('.tbtn');if(k===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
+ seek.value=0;$('#time').textContent='0:00 / '+fmt(t.dur);setNeedle(D.env[i][0]||0);
+ document.title=t.title+' · PRESSURE SYSTEM · The Fare Evaders';
+ if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:t.title,artist:'The Fare Evaders',album:'PRESSURE SYSTEM',artwork:[{src:'assets/art/cover.jpg',sizes:'1000x1000',type:'image/jpeg'}]});}catch(e){}}
+ if(play){var p=au.play();if(p&&p.catch)p.catch(function(){msg.textContent='Press play to start. Your browser blocked autoplay.';});}
+}
+function toggle(){if(cur<0){load(0,true);return;}if(au.paused){var p=au.play();if(p&&p.catch)p.catch(function(){msg.textContent='Could not play this track. Try the MP3 download link.';});}else au.pause();}
+playB.addEventListener('click',toggle);
+$('#prev').addEventListener('click',function(){if(au.currentTime>3){au.currentTime=0;}else load(cur<=0?0:cur-1,!au.paused||cur<0);});
+$('#next').addEventListener('click',function(){load(Math.min(cur+1,D.tracks.length-1),true);});
+au.addEventListener('play',function(){playB.innerHTML=ICO_PAUSE;playB.setAttribute('aria-label','Pause');});
+au.addEventListener('pause',function(){playB.innerHTML=ICO_PLAY;playB.setAttribute('aria-label','Play');});
+au.addEventListener('ended',function(){if($('#auto').checked&&cur<D.tracks.length-1)load(cur+1,true);else{playB.innerHTML=ICO_PLAY;}});
+au.addEventListener('error',function(){msg.textContent='This track did not load. Check your connection, or use its MP3 link.';});
+function tick(){
+ if(cur>=0){var d=au.duration||D.tracks[cur].dur,c=au.currentTime||0,env=D.env[cur];
+  var x=Math.min(env.length-1,c),i=Math.floor(x),f=x-i,v=env[i]*(1-f)+(env[Math.min(env.length-1,i+1)])*f;
+  setNeedle(v);
+  var frac=d?c/d:0;$('#tph').setAttribute('x1',frac*600);$('#tph').setAttribute('x2',frac*600);
+  $('#trace').setAttribute('aria-valuenow',Math.round(frac*100));
+  if(!seeking)seek.value=Math.round(frac*1000);
+  $('#time').textContent=fmt(c)+' / '+fmt(d);}
+ requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+seek.addEventListener('input',function(){seeking=true;if(cur>=0&&au.duration)au.currentTime=seek.value/1000*au.duration;});
+seek.addEventListener('change',function(){seeking=false;});
+function traceSeek(e){if(cur<0||!au.duration)return;var r=$('#trace').getBoundingClientRect();au.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*au.duration;}
+$('#trace').addEventListener('click',traceSeek);
+$('#trace').addEventListener('keydown',function(e){if(cur<0)return;if(e.key==='ArrowRight'){au.currentTime=Math.min(au.duration||0,au.currentTime+5);e.preventDefault();}if(e.key==='ArrowLeft'){au.currentTime=Math.max(0,au.currentTime-5);e.preventDefault();}});
+$('#vol').addEventListener('input',function(e){au.volume=e.target.value/100;});
+$('#enterBtn').addEventListener('click',function(){setTimeout(function(){var b=document.querySelector('#tl li:first-child .tbtn');if(b)b.focus({preventScroll:true});},400);});
+if('mediaSession' in navigator){try{navigator.mediaSession.setActionHandler('previoustrack',function(){$('#prev').click()});navigator.mediaSession.setActionHandler('nexttrack',function(){$('#next').click()});}catch(e){}}
+load(0,false);
+if(location.protocol==='file:'){document.querySelectorAll('#dlTop,#dlList').forEach(function(a){a.title='Needs an internet connection';});}
+</script>
+</body>
+</html>
